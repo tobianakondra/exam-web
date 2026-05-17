@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails du Produit - ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product-detail.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="logo">
+            <img src="shop.png" alt="logo" width="25px" />
+            <span>ShopEase</span>
+        </div>
+        <div class="nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="index.html#produits">Products</a>
+            <a href="about.html">about</a>
+            <a href="contact.html">contact</a>
+        </div>
+        <div class="auth">
+            <button onclick="window.location.href='login.html'">login</button>
+            <button onclick="window.location.href='signup.html'">sign up</button>
+        </div>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars" onclick="togglemenu()"></i>
+        </div>
+    </header>
+
+    <div class="product-detail-container">
+        <button class="back-button" onclick="window.history.back()">
+            <i class="fas fa-arrow-left"></i>
+            Retour
+        </button>
+
+        <div class="product-detail-wrapper">
+            <div class="product-image-section">
+                <div class="main-image-container">
+                    <img id="product-main-image" src="" alt="Image du produit" class="main-image">
+                    <div class="image-badge" id="discount-badge" style="display: none;">
+                        <span id="discount-percent"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-info-section">
+                <div class="product-header">
+                    <span class="product-category" id="product-category"></span>
+                    <h1 class="product-title" id="product-title"></h1>
+                    <p class="product-description" id="product-description"></p>
+                </div>
+
+                <div class="product-pricing">
+                    <div class="price-container">
+                        <span class="current-price" id="current-price"></span>
+                        <span class="original-price" id="original-price" style="display: none;">
+                            <del id="original-price-value"></del>
+                        </span>
+                    </div>
+                    <div class="savings" id="savings" style="display: none;">
+                        <i class="fas fa-tag"></i>
+                        <span>Vous économisez <strong id="savings-amount"></strong></span>
+                    </div>
+                </div>
+
+                <div class="product-features">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Produit authentique garanti</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Livraison rapide disponible</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-undo"></i>
+                        <span>Retour gratuit sous 30 jours</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Paiement sécurisé</span>
+                    </div>
+                </div>
+
+                <div class="product-actions">
+                    <button class="add-to-cart-btn" id="add-to-cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        Ajouter au panier
+                    </button>
+                    <button class="buy-now-btn" id="buy-now-btn">
+                        <i class="fas fa-bolt"></i>
+                        Acheter maintenant
+                    </button>
+                </div>
+
+                <div class="product-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-box"></i>
+                        <span>En stock</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-star"></i>
+                        <span>Note: 4.8/5</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-users"></i>
+                        <span>+500 ventes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section footer-brand">
+                <div class="brand-info">
+                    <img src="shop.png" alt="logo" width="30px"/>
+                    <span class="brand-name">ShopEase</span>
+                </div>
+                <p class="brand-description">Votre destination pour l'élégance et le bien-être</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section footer-links">
+                <h3 class="footer-title">Liens utiles</h3>
+                <nav class="footer-nav">
+                    <a href="index.html" class="footer-link">Accueil</a>
+                    <a href="index.html#produits" class="footer-link">Produits</a>
+                    <a href="about.html" class="footer-link">À propos</a>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </nav>
+            </div>
+
+            <div class="footer-section footer-categories">
+                <h3 class="footer-title">Catégories</h3>
+                <nav class="footer-nav">
+                    <a href="#" class="footer-link">Chemises</a>
+                    <a href="#" class="footer-link">Vestes</a>
+                    <a href="#" class="footer-link">Chaussures</a>
+                    <a href="#" class="footer-link">Montres</a>
+                    <a href="#" class="footer-link">Lacoste</a>
+                </nav>
+            </div>
+
+            <div class="footer-section footer-contact">
+                <h3 class="footer-title">Contact</h3>
+                <div class="contact-info">
+                    <p class="contact-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Avenue 3546<br>
+                        Dakar, Sénégal
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <span class="copyright">&copy;ShopEase 2025 tout droits réservé </span>
+
+    <script src="js/product-detail.js" defer></script>
+</body>
+</html>

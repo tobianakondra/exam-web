@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="script.js" defer></script>
+<body>
+
+    <header class="header">
+      <div class="logo">
+        <img src="shop.png" alt="logo" width="25px" />
+        <span>ShopEase</span>
+      </div>
+      <div class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="#">Products</a>
+        <a href="about.html">about</a>
+        <a href="contact.html">contact</a>
+      </div>
+      <div class="auth">
+        <button onclick="window.location.href='login.html'">login</button>
+        <button onclick="window.location.href='signup.html'">sign up</button>
+      </div>
+      <div class="hamburger">
+        <i class="fa-solid fa-bars" onclick="togglemenu()"></i>
+      </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="hero-content">
+            <h1 class="title">À propos de ShopEase</h1>
+            <p class="para">Votre destination pour l'élégance masculine, dédiée à révéler votre style unique</p>
+        </div>
+    </section>
+
+    <!-- Main About Section -->
+    <section class="about-main">
+        <div class="about-container">
+            <div class="about-content">
+                <div class="story-section">
+                    <h2 class="section-title">Notre Histoire</h2>
+                    <div class="story-content">
+                        <p>Notre boutique est née d'une passion : celle d'offrir aux hommes des accessoires qui valorisent leur style, leur personnalité et leur élégance.</p>
+                        <p>Pendant longtemps, Richard Claude Émile DIATTA, le fondateur, a constaté que les hommes avaient peu d'options pour trouver des accessoires modernes, de qualité et véritablement pensés pour eux.</p>
+                        <p>Face à ce manque, il décide de créer une plateforme dédiée entièrement à la mode masculine. Le site voit alors le jour avec une mission claire : proposer des accessoires tendance, durables et accessibles.</p>
+                    </div>
+                </div>
+
+                <div class="founder-section">
+                    <h3 class="founder-title">Le fondateur : Richard Claude Émile DIATTA</h3>
+                    <p>Originaire d'un milieu où le soin de l'apparence est un signe de respect et de confiance en soi, Richard Claude Émile DIATTA a toujours été animé par l'envie d'aider les hommes à se sentir mieux dans leur peau.</p>
+                    <p>Passionné par le design, l'art du détail et les tendances masculines, il imagine une boutique qui reflète ses valeurs : élégance, qualité et simplicité.</p>
+                    <p><strong>Son ambition était simple : créer un espace où chaque homme peut trouver l'accessoire qui lui ressemble.</strong></p>
+                </div>
+            </div>
+
+            <div class="about-image">
+                <img src="about.png" alt="ShopEase - Mode masculine élégante" class="about-img">
+            </div>
+        </div>
+    </section>
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="section-header">
+            <h2 class="section-title">Nos Valeurs</h2>
+            <p class="section-subtitle">Les principes qui guident notre approche et notre engagement envers vous</p>
+        </div>
+
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">
+        <i class="fa-solid fa-heart"></i>
+                </div>
+                <h3 class="value-title">Passion</h3>
+                <p class="value-description">Nous sommes passionnés par l'élégance masculine et nous nous engageons à vous offrir les meilleurs accessoires.</p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h3 class="value-title">Excellence</h3>
+                <p class="value-description">Chaque produit est soigneusement sélectionné pour sa qualité exceptionnelle et son design raffiné.</p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h3 class="value-title">Proximité</h3>
+                <p class="value-description">Notre équipe est à votre écoute pour vous conseiller et vous accompagner dans vos choix.</p>
+      </div>
+
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fa-solid fa-lightbulb"></i>
+      </div>
+                <h3 class="value-title">Innovation</h3>
+                <p class="value-description">Nous restons à l'avant-garde des tendances pour vous proposer les dernières innovations.</p>
+      </div>
+      </div>
+    </section>
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="mission-content">
+            <h2 class="section-title">Notre Mission</h2>
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3>Des designs modernes</h3>
+                    <p>Accessoires contemporains qui s'adaptent à tous les styles</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3>Des matériaux de qualité</h3>
+                    <p>Une sélection rigoureuse pour une durabilité exceptionnelle</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fa-solid fa-tags"></i>
+                    </div>
+                    <h3>Des prix accessibles</h3>
+                    <p>L'élégance à portée de tous les budgets</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3>Une expérience client irréprochable</h3>
+                    <p>Un accompagnement personnalisé à chaque étape</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Commitment Section -->
+    <section class="commitment-section">
+        <div class="section-header">
+            <h2 class="section-title">Notre Engagement</h2>
+            <p class="section-subtitle">Nous nous engageons à vous offrir une expérience d'achat exceptionnelle</p>
+        </div>
+
+        <div class="commitment-grid">
+            <div class="commitment-card">
+                <div class="commitment-icon">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <h3 class="commitment-title">Authenticité</h3>
+                <p class="commitment-description">Nous garantissons l'authenticité de tous nos produits et travaillons uniquement avec des marques de confiance.</p>
+            </div>
+
+            <div class="commitment-card">
+                <div class="commitment-icon">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <h3 class="commitment-title">Livraison Express</h3>
+                <p class="commitment-description">Livraison rapide et sécurisée pour que vous puissiez profiter de vos achats dans les meilleurs délais.</p>
+            </div>
+
+            <div class="commitment-card">
+                <div class="commitment-icon">
+                    <i class="fa-solid fa-headset"></i>
+      </div>
+                <h3 class="commitment-title">Support 24/7</h3>
+                <p class="commitment-description">Notre équipe est disponible pour vous accompagner et répondre à toutes vos questions.</p>
+      </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section footer-brand">
+          <div class="brand-info">
+            <img src="shop.png" alt="logo" width="30px"/>
+            <span class="brand-name">ShopEase</span>
+          </div>
+          <p class="brand-description">Votre destination pour l'élégance et le bien-être</p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-section footer-links">
+          <h3 class="footer-title">Liens utiles</h3>
+          <nav class="footer-nav">
+            <a href="index.html" class="footer-link">Accueil</a>
+            <a href="#produits" class="footer-link">Produits</a>
+            <a href="about.html" class="footer-link">À propos</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </nav>
+        </div>
+
+        <div class="footer-section footer-categories">
+          <h3 class="footer-title">Catégories</h3>
+          <nav class="footer-nav">
+            <a href="#" class="footer-link">Chemises</a>
+            <a href="#" class="footer-link">Vestes</a>
+            <a href="#" class="footer-link">Chaussures</a>
+            <a href="#" class="footer-link">Montres</a>
+            <a href="#" class="footer-link">Lacoste</a>
+          </nav>
+        </div>
+
+        <div class="footer-section footer-contact">
+          <h3 class="footer-title">Contact</h3>
+          <div class="contact-info">
+            <p class="contact-address">
+              <i class="fas fa-map-marker-alt"></i>
+              Avenue 3546<br>
+              Dakar, Sénégal
+            </p>
+          </div>
+          </div>
+        </div>
+    </footer>
+  <span class="copyright">&copy;ShopEase 2025 tout droits réservé </span>
+</body>
+</html>

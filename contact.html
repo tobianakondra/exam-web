@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="script.js" defer></script>
+</head>
+<body>
+     <header class="header">
+      <div class="logo">
+        <img src="shop.png" alt="logo" width="25px" />
+        <span>ShopEase</span>
+      </div>
+      <div class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="#">Products</a>
+        <a href="about.html">about</a>
+        <a href="contact.html">contact</a>
+      </div>
+      <div class="auth">
+        <button onclick="window.location.href='login.html'">login</button>
+        <button onclick="window.location.href='signup.html'">sign up</button>
+      </div>
+      <div class="hamburger">
+        <i class="fa-solid fa-bars" onclick="togglemenu()"></i>
+      </div>
+    </header>
+    <h2 class="title">Nous contactez</h2>
+    <p class="p-contact">Une question ? Un conseil personnalisé ? Notre équipe est là pour vous accompagner</p>
+    <section class="contact">
+        
+        <div class="info-group">
+            <div class="info">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <p> <strong class="i-title">Adresse</strong> 123 des Hommes, Ziguinchor, Senegal</p>
+            </div>
+            <div class="info">
+                <i class="fa-solid fa-phone"></i>
+                <p> <strong class="i-title">Téléphone</strong> +221 78 173 7385</p>
+            </div>
+            <div class="info">
+                <i class="fa-regular fa-message"></i>
+                <p> contact@shopease.com</p>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form action="" class="formulaire">
+                <h2>Envoyez nous un message</h2>
+                <div class="input-group">
+                    <span>Nom Complet</span> <br>
+                    <input type="text" name="" id="" required>
+                    
+                </div>
+                <div class="input-group">
+                  <span>Email</span> <br>
+                    <input type="email" name="" id="" required placeholder="">
+                    
+                </div>
+                <label class="message">Message</label> <br>
+                <textarea name="" id=""></textarea>
+                
+                <div class="sent">
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i>envoyer un message</button>
+                </div>
+                
+            </form>
+        </div>
+    </section>
+    <section class="location">
+      <h3>notre localisation</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.991441031619!2d2.2919010124187293!3d48.85837360058762!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2ssn!4v1764506836158!5m2!1sfr!2ssn" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      
+    </section>
+        <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section footer-brand">
+          <div class="brand-info">
+            <img src="shop.png" alt="logo" width="30px"/>
+            <span class="brand-name">ShopEase</span>
+          </div>
+          <p class="brand-description">Votre destination pour l'élégance et le bien-être</p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-section footer-links">
+          <h3 class="footer-title">Liens utiles</h3>
+          <nav class="footer-nav">
+            <a href="index.html" class="footer-link">Accueil</a>
+            <a href="#produits" class="footer-link">Produits</a>
+            <a href="about.html" class="footer-link">À propos</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </nav>
+        </div>
+
+        <div class="footer-section footer-categories">
+          <h3 class="footer-title">Catégories</h3>
+          <nav class="footer-nav">
+            <a href="#" class="footer-link">Chemises</a>
+            <a href="#" class="footer-link">Vestes</a>
+            <a href="#" class="footer-link">Chaussures</a>
+            <a href="#" class="footer-link">Montres</a>
+            <a href="#" class="footer-link">Lacoste</a>
+          </nav>
+        </div>
+
+        <div class="footer-section footer-contact">
+          <h3 class="footer-title">Contact</h3>
+          <div class="contact-info">
+            <p class="contact-address">
+              <i class="fas fa-map-marker-alt"></i>
+              Avenue 3546<br>
+              Dakar, Sénégal
+            </p>
+          </div>
+          </div>
+        </div>
+    </footer>
+  <span class="copyright">&copy;ShopEase 2025 tout droits réservé </span>
+</body>
+</html>

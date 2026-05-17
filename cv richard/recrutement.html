@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="cv.css" />
+    <title>Mon CV</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="gauche">
+        <div class="photo">
+          
+        </div>
+        <div class="info">
+          <h3>Richard Claude Emile </h3>
+          <h3>DIATTA</h3>
+          <h3>29/12/2005 à Ziguinchor <br /></h3>
+          <h3>Mail: rce.d@zig.univ.sn <br /></h3>
+          <h3>Tél : 781737385</h3>
+        </div>
+        <div class="menu"><a href="index1.html">Regardez mon cv</a> <br /></div>
+      </div>
+      <div class="droite">
+        <div class="header">
+          <h2>Richard Claude Emile DIATTA</h2>
+          <h3>Etudiant en Licence 1</h3>
+        </div>
+        <div>
+          <form method="post" action="traitement.php">
+            <fieldset>
+              <legend><h1>Coordonnées de l'entreprise:</h1></legend>
+              <table>
+                  <tr>
+                    <td class="td-3">
+                      <label for="">Nom de l'Entreprise</label>
+                    <!-- -->
+                      <input type="text" name="nom_entreprise" id="" class="champ" required>
+                    </td>
+                    <td class="td-3">
+                      <label for="">Email de l'Entreprise</label>
+                      <input type="email" name="email_entreprise" id="" class="champ" required>
+                    </td>
+                    <td class="td-3">
+                      <label for="">Mots De Passe </label>
+                      <input type="password" name="" id="" class="champ">
+                    </td>
+                    <tr>
+                      <td class="td-3">
+                        <label for=""></label><br>
+                        <select name="" id="">
+                          <option value="Dakar">Dakar</option>
+                          <option value="Thies">Thies</option>
+                          <option value="Saint-Louis">Saint-Louis</option>
+                          <option value="Ziguinchor">Ziguinchor</option>
+                        <select>
+                      </td>
+                      <td class="td-3"></td>
+                      <td class="td-3"></td>
+                    </tr>
+                  </tr>
+                  <tr>
+                    <td class="td-3"></td>
+                    <td class="td-3"></td>
+                    <td class="td-3"></td>
+                  </tr>
+              </table>
+            </fieldset>
+            <br>
+            
+          </form>
+          <form method="post" action="traitement.php">
+            <fieldset>
+              <legend><h1>Prosition de l'entreprise</h1></legend>
+              <table>
+                <tr>
+                  <td class="td-3">
+                    <label for="">Poste proposé</label><br>
+                    <input type="radio" name="" id="dg">
+                    <label for="dg">Directeur Général</label><br>
+                    <input type="radio" name="" id="dga">
+                     <label for="dga">Directeur Général adjoint</label><br>
+                     <input type="radio" name="" id="em">
+                     <label for="em">employer</label><br>
+                  </td>
+                  <td class="td-3">
+                    <label for="">Date de Démarrage:</label>
+                    <input type="date" name="date-demarrage" id="" class="champ">
+                  </td>
+                  <td class="td-3">
+                    <label for="">Temps de travail:</label><br>
+                    <input type="checkbox" name="temsp" id="temps">
+                    <label for="partiel">A temsp partiel</label><br>
+                    <input type="checkbox" name="temsp" id="temps">
+                    <label for="partiel">A temsp plein</label><br>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="td-3">
+                    <label for="">Salaire Attendu</label>
+                    <input type="number" name="" id="">
+                  </td>
+                  <td class="td-3">
+                    <label for="">Qu'attendez-vous de moi</label>
+                    <textarea name="commentaire" id=""></textarea>
+                  </td>
+                </tr>
+              </table>
+            </fieldset>
+            <button type="submit">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

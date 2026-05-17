@@ -1,0 +1,194 @@
+{
+  "produitsPhares": [
+    {
+      "id": 1,
+      "image": "img.jpg",
+      "prix": "30000F",
+      "titre": "kakashi hatake",
+      "description": "white style for ninja",
+      "categorie": "accessoire",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 2,
+      "image": "img1.jpg",
+      "prix": "15000F",
+      "titre": "pull over",
+      "description": "pull over de qualité",
+      "categorie": "vetement",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 3,
+      "image": "img2.jpeg",
+      "prix": "25000F",
+      "titre": "air jordan",
+      "description": "air jordan confortable",
+      "categorie": "chaussure",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 4,
+      "image": "img3.jpg",
+      "prix": "50000F",
+      "titre": "sasuke style",
+      "description": "ensemble nike konoha",
+      "categorie": "ensemble",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 5,
+      "image": "img4.jpg",
+      "prix": "5500F",
+      "titre": "real madrid",
+      "description": "real madrid original",
+      "categorie": "maillot",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 6,
+      "image": "img5.jpg",
+      "prix": "5500F",
+      "titre": "Spotify Barça",
+      "description": "maillot barça 2025",
+      "categorie": "maillot",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 7,
+      "image": "img6.jpg",
+      "prix": "35000F",
+      "titre": "Reebok",
+      "description": "reebok shoes high level",
+      "categorie": "chaussure",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 8,
+      "image": "img7.jpg",
+      "prix": "90000F",
+      "titre": "veste",
+      "description": "veste glamour",
+      "categorie": "vetement",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 9,
+      "image": "img14.jpg",
+      "prix": "35.000F",
+      "titre": "Nike Soccer",
+      "description": "Chaussures de football",
+      "categorie": "chaussure",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 10,
+      "image": "img13.jpg",
+      "prix": "32.000F",
+      "titre": "Adidas",
+      "description": "vetement Adidas",
+      "categorie": "vetement",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 11,
+      "image": "img15.jpg",
+      "prix": "4500F",
+      "titre": "maillot psg",
+      "description": "original psg",
+      "categorie": "maillot",
+      "reduction": null,
+      "prixOriginal": null
+    },
+    {
+      "id": 12,
+      "image": "img16.jpg",
+      "prix": "4500F",
+      "titre": "Bayern Munich",
+      "description": "original maillot",
+      "categorie": "maillot",
+      "reduction": null,
+      "prixOriginal": null
+    }
+  ],
+  "offresSpeciales": [
+    {
+      "id": 13,
+      "image": "img8.jpg",
+      "prix": "176.000F",
+      "titre": "konoha pack",
+      "description": "pour les ninja d'elites",
+      "categorie": "pack",
+      "reduction": "-12%",
+      "prixOriginal": "200.000F"
+    },
+    {
+      "id": 14,
+      "image": "img9.jpeg",
+      "prix": "63.000F",
+      "titre": "chemise rose 🌹",
+      "description": "chemise high level",
+      "categorie": "vetement",
+      "reduction": "-10%",
+      "prixOriginal": "70.000F"
+    },
+    {
+      "id": 15,
+      "image": "img10.jpg",
+      "prix": "9.700F",
+      "titre": "lacoste",
+      "description": "lacoste haut de gamme",
+      "categorie": "vetement",
+      "reduction": "-3%",
+      "prixOriginal": "10.000F"
+    },
+    {
+      "id": 16,
+      "image": "img11.jpg",
+      "prix": "332.500F",
+      "titre": "montre rolex",
+      "description": "milieu de gamme rolex",
+      "categorie": "accessoire",
+      "reduction": "-5%",
+      "prixOriginal": "350.000F"
+    },
+    {
+      "id": 17,
+      "image": "img18.jpg",
+      "prix": "57.000F",
+      "titre": "🛒 Sabador",
+      "description": "vetement senegalais",
+      "categorie": "vetement",
+      "reduction": "-5%",
+      "prixOriginal": "60.000F"
+    },
+    {
+      "id": 18,
+      "image": "img19.jpg",
+      "prix": "4850F",
+      "titre": "men's short",
+      "description": "confortable short",
+      "categorie": "vetement",
+      "reduction": "-3%",
+      "prixOriginal": "5000F"
+    }
+  ],
+  "meta": {
+    "totalProduits": 18,
+    "totalProduitsPhares": 12,
+    "totalOffresSpeciales": 6,
+    "categories": ["accessoire", "vetement", "chaussure", "ensemble", "maillot", "pack"],
+    "devise": "F CFA",
+    "derniereMiseAJour": "2024-01-05"
+  }
+}
